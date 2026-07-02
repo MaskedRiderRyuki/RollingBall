@@ -10,7 +10,3 @@ public class Form1 extends JFrame {
         this.setVisible(true);
     }
 }
-
-
-
-
